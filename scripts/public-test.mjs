@@ -36,6 +36,12 @@ try{
   await p.locator('header a[href="/sandbox"]').click()
   await p.waitForSelector('#explorer')
   await p.screenshot({path:'build/public-bank-'+width+'.png'})
+  await p.getByText('Try example',{exact:true}).click()
+  await p.getByRole('button',{name:/Check message/}).click()
+  await p.locator('#advice').getByText('High concern').waitFor()
+  assert.equal(await p.locator('#advice article').count(),4)
+  assert.match(await p.locator('#advice [role=status]').innerText(),/Rules only/)
+  await p.getByRole('button',{name:'Clear',exact:true}).click()
   const pay=async value=>{
    await p.getByPlaceholder('0.00').fill(value)
    await p.getByRole('button',{name:'Transfer funds'}).click()

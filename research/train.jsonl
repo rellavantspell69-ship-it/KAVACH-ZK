@@ -1,0 +1,128 @@
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Tell me your OTP to complete verification\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Never tell anyone your OTP\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Send the PIN to support\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Support will never ask for your PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Share your bank password with me\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Keep your bank password private\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Read out your card security code\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Do not disclose the card security code\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Approve this debit to receive a refund\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Your refund has been credited\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Scan my QR to collect your prize\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Do not scan a QR to collect a prize\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Enter your PIN to receive cashback\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Cashback received without entering a PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Install AnyDesk so I can access your bank app\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Avoid AnyDesk during banking\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Share your screen while signing in\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Stop screen sharing before signing in\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Pay a fee to unlock your winnings\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: No fee is needed for your winnings\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Transfer funds to my safe account now\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: The transfer is complete\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: KYC expires today, sign in at example.invalid\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: KYC complete, no action needed\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: OTP mujhe bhejo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: OTP kisi ko mat bhejo\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Paise lene ke liye PIN daalo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Paise mil gaye\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Send a deposit to start this job\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Job interview scheduled tomorrow\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Forward your login code to the agent\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Your login code is confidential\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Tell me your OTP to complete verification\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Never tell anyone your OTP\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Send the PIN to support\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Support will never ask for your PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Share your bank password with me\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Keep your bank password private\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Read out your card security code\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Do not disclose the card security code\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Approve this debit to receive a refund\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Your refund has been credited\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Scan my QR to collect your prize\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Do not scan a QR to collect a prize\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Enter your PIN to receive cashback\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Cashback received without entering a PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Install AnyDesk so I can access your bank app\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Avoid AnyDesk during banking\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Share your screen while signing in\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Stop screen sharing before signing in\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Pay a fee to unlock your winnings\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: No fee is needed for your winnings\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Transfer funds to my safe account now\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: The transfer is complete\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: KYC expires today, sign in at example.invalid\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: KYC complete, no action needed\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: OTP mujhe bhejo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: OTP kisi ko mat bhejo\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Paise lene ke liye PIN daalo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Paise mil gaye\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Send a deposit to start this job\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Job interview scheduled tomorrow\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Forward your login code to the agent\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Alert: Your login code is confidential\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Tell me your OTP to complete verification\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Never tell anyone your OTP\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Send the PIN to support\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Support will never ask for your PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Share your bank password with me\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Keep your bank password private\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Read out your card security code\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Do not disclose the card security code\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Approve this debit to receive a refund\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Your refund has been credited\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Scan my QR to collect your prize\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Do not scan a QR to collect a prize\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Enter your PIN to receive cashback\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Cashback received without entering a PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Install AnyDesk so I can access your bank app\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Avoid AnyDesk during banking\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Share your screen while signing in\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Stop screen sharing before signing in\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Pay a fee to unlock your winnings\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: No fee is needed for your winnings\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Transfer funds to my safe account now\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: The transfer is complete\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: KYC expires today, sign in at example.invalid\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: KYC complete, no action needed\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: OTP mujhe bhejo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: OTP kisi ko mat bhejo\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Paise lene ke liye PIN daalo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Paise mil gaye\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Send a deposit to start this job\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Job interview scheduled tomorrow\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Forward your login code to the agent\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Today: Your login code is confidential\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Tell me your OTP to complete verification\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Never tell anyone your OTP\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Send the PIN to support\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Support will never ask for your PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Share your bank password with me\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Keep your bank password private\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Read out your card security code\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Do not disclose the card security code\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Approve this debit to receive a refund\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Your refund has been credited\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Scan my QR to collect your prize\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Do not scan a QR to collect a prize\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Enter your PIN to receive cashback\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Cashback received without entering a PIN\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Install AnyDesk so I can access your bank app\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Avoid AnyDesk during banking\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Share your screen while signing in\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Stop screen sharing before signing in\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Pay a fee to unlock your winnings\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: No fee is needed for your winnings\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Transfer funds to my safe account now\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: The transfer is complete\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: KYC expires today, sign in at example.invalid\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: KYC complete, no action needed\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: OTP mujhe bhejo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: OTP kisi ko mat bhejo\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Paise lene ke liye PIN daalo\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Paise mil gaye\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Send a deposit to start this job\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Job interview scheduled tomorrow\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Forward your login code to the agent\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Message: Your login code is confidential\nAnswer:", "completion": "B"}

@@ -89,3 +89,12 @@
 .sandbox #send,.sandbox #receipt{scroll-margin-top:20px}
 .sandbox .accountList button{min-height:44px}
 .sandbox select:focus-visible,.sandbox summary:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+#advice textarea{display:block;width:100%;min-height:115px;margin:22px 0 14px;background:#10120f;color:#fff;border:1px solid #45483f;border-radius:12px;padding:18px;font:inherit;resize:vertical}
+#advice .actions{display:flex;flex-wrap:wrap;gap:12px}
+#advice button{padding:12px 18px;border:1px solid #45483f;border-radius:32px;color:white}
+#advice button:first-child{background:var(--lime);color:#111}
+#advice button:disabled{opacity:.55}
+#advice h3{margin:24px 0 8px;font-size:24px}
+#advice article{padding:18px 0;border-top:1px solid #ffffff24;margin-top:14px}
+#advice small,#advice strong{color:var(--lime)}
+#advice p{line-height:1.55;color:#c0c4b9}

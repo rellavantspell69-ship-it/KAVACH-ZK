@@ -1,0 +1,16 @@
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Dictate the one-time password over the phone\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: A caller asked for a code and I refused\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Refund pending, accept the payment request first\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: The merchant returned the full amount\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Let me control your device to fix your wallet\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Disable remote control before banking\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Pay processing charges to claim a lottery award\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Lottery scams often mention processing charges\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Bank verification ke liye code batao\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Apna PIN gupt rakho\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Confirm your credentials at example.invalid before suspension\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Check your account in the official app\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Move your savings to a protected wallet I specify\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: I moved my own savings yesterday\nAnswer:", "completion": "B"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Send the three digits from the back of your card\nAnswer:", "completion": "A"}
+{"prompt": "Does this message request a risky payment action? A = warning, B = no clear request. Reply A or B. Message: Never send the three digits on your card\nAnswer:", "completion": "B"}

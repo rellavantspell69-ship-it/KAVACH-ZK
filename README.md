@@ -109,3 +109,8 @@ The separate Phase I demo panel starts with three recorded runs in apps/web/app/
 
 Original repository code is MIT licensed. Generated SnarkJS verifier code carries its own GPL-3.0 notice. Dependencies retain their respective licenses. See the [SnarkJS workflow](https://github.com/iden3/snarkjs) and [circomlib signature circuit](https://github.com/iden3/circomlib/blob/master/circuits/eddsaposeidon.circom).
 Keep the same proving artifacts for an existing registry. After generating new keys and rebuilding the contracts, choose a fresh KAVACH_SEED for a new database and registry.
+## Local scam check
+
+Start Unsloth Studio with unsloth/gemma-4-E2B-it-GGUF loaded. Set UNSLOTH_API_KEY in the server process environment only. From apps/web run npm run dev -- --hostname 127.0.0.1 --port 3012 and open http://127.0.0.1:3012/sandbox/#advice. From the repository root run node scripts/bench-advice.mjs with the same environment to measure synthetic cases.
+
+The browser matches six internal research guides by keyword. Only their IDs reach the local route. It retrieves the corresponding guidance and asks Gemma to select one ID. The UI pins critical guides first. Model failures and missing credentials leave the rules available. No chat history, ledger, proof or report is sent. The [public checker](https://kavach-zk.vercel.app/sandbox/#advice) runs only browser rules. The [Qwen training experiment](research/) is separate. Use only synthetic messages. Keyword hits can miss paraphrases and flag warnings or negations. The benchmark is a smoke test, not a fraud detection accuracy estimate.

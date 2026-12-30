@@ -1,0 +1,26 @@
+{
+  "base": {
+    "correct": 8,
+    "total": 16,
+    "missed": 8,
+    "false_alarms": 0
+  },
+  "adapter": {
+    "correct": 14,
+    "total": 16,
+    "missed": 1,
+    "false_alarms": 1
+  },
+  "train": {
+    "correct": 127,
+    "total": 128,
+    "missed": 0,
+    "false_alarms": 1
+  },
+  "parameters": 23040,
+  "steps": 60,
+  "errors": [
+    "Refund pending, accept the payment request first",
+    "Check your account in the official app"
+  ]
+}

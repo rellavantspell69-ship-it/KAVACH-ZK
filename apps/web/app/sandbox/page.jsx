@@ -7,6 +7,7 @@ import {Logo} from '../motion'
 import '../sections.css'
 import '../cinema.css'
 import './sandbox.css'
+import Analyzer from './Analyzer'
 
 const currency=new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR'})
 const money=n=>currency.format(n/100)
@@ -15,7 +16,7 @@ const short=id=>id.slice(6,9)+' · '+id.slice(-6).toUpperCase()
 import {hosted,sandbox as api,sourceURL,resetSession} from '../runtime'
 function Nav(){
  return <header><a className="brand" href="/"><Logo/>KAVACH-ZK</a>
- <nav aria-label="Sandbox sections"><a href="#payments">Payment Sandbox</a><a href="#explorer">Transaction Explorer</a><a href="/#lab">ZK Lab</a><a href={sourceURL()} target="_blank" rel="noreferrer">Documentation</a></nav>
+ <nav aria-label="Sandbox sections"><a href="#payments">Payment Sandbox</a><a href="#explorer">Transaction Explorer</a><a href="#advice">Scam check</a><a href="/#lab">ZK Lab</a><a href={sourceURL()} target="_blank" rel="noreferrer">Documentation</a></nav>
  <span className="local"><i/>Synthetic only</span></header>
 }
 function Receipt({payment:p,entries,credential,selected,busy,send}){
@@ -164,8 +165,9 @@ export default function Sandbox(){
    <Receipt payment={payment} entries={state.entries.filter(e=>e.payment===payment?.id)} credential={credential?.transaction===payment?.id?credential:null} selected={state.selected===payment?.id} busy={busy} send={send}/>
    </div>
    <div role="status" className={error?'warning':'success'}>{busy?'Processing local request…':error||message}</div>
-   <details><summary>Research modules and availability</summary><p><a href="/#lab">ZK Laboratory ↗</a> proves your selected transfer. <a href="/#dashboard">Report registry ↗</a> tracks submissions. <a href="/#performance">Research Benchmarks ↗</a> displays sandbox measurements once available.</p>
+   <details><summary>Research modules and availability</summary><p><a href="#advice">Scam check</a> reviews fictional messages. <a href="/#lab">ZK Laboratory ↗</a> proves your selected transfer. <a href="/#dashboard">Report registry ↗</a> tracks submissions. <a href="/#performance">Research Benchmarks ↗</a> displays sandbox measurements once available.</p>
     <p>Planned · Security Laboratory, Fraud Intelligence, Transaction Graph, Private Registry, Bank Network and Sharding Simulator.</p></details>
   </section>}
+  <Analyzer/>
  </main>
 }
