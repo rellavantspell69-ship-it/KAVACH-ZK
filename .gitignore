@@ -1,0 +1,17 @@
+node_modules/
+build/
+out/
+cache/
+.next/
+.env*
+*.wtns
+*.ptau
+*.zkey
+contracts/src/Groth16Verifier.sol
+contracts/src/PaymentVerifier.sol
+
+*.r1cs
+transaction_js/
+data/
+*.sqlite*
+.vercel/

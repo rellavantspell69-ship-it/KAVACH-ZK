@@ -1,0 +1,46 @@
+{
+  "name": "kavach-zk",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "setup": "node scripts/setup.mjs && node scripts/payment-setup.mjs",
+    "setup:payment": "node scripts/payment-setup.mjs",
+    "test": "vitest run",
+    "demo": "tsx scripts/demo.ts",
+    "check": "tsc --noEmit",
+    "contracts": "node scripts/contracts.mjs",
+    "all": "npm run setup && npm run contracts && npm run check && npm test && npm run demo",
+    "seed": "tsx scripts/seed.ts",
+    "test:visual": "node scripts/visual.mjs",
+    "test:kinetics": "node scripts/kinetics.mjs all",
+    "build:public": "node scripts/public-site.mjs",
+    "test:public": "node scripts/public-test.mjs"
+  },
+  "dependencies": {
+    "circomlib": "2.0.5",
+    "circomlibjs": "0.1.7",
+    "ethers": "6.18.0",
+    "snarkjs": "0.7.6"
+  },
+  "devDependencies": {
+    "@foundry-rs/anvil-win32-amd64": "1.7.1",
+    "@foundry-rs/forge-win32-amd64": "1.7.1",
+    "@types/node": "24.10.1",
+    "buffer": "6.0.3",
+    "circom2": "0.2.23",
+    "esbuild": "0.27.7",
+    "events": "3.3.0",
+    "playwright": "1.56.1",
+    "pngjs": "7.0.0",
+    "process": "0.11.10",
+    "stream-browserify": "3.0.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "overrides": {
+    "bfj": "7.0.2",
+    "ws": "8.23.4"
+  }
+}

@@ -1,0 +1,31 @@
+name: Protocol and browser checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: windows-latest
+    timeout-minutes: 35
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm ci --prefix apps/web
+      - run: npm run setup
+      - run: npm run contracts
+      - run: npm run check
+      - run: npm test
+      - run: npm run demo
+      - run: npm run build:public
+      - run: npm run test:public
+      - run: node node_modules/next/dist/bin/next build --webpack
+        working-directory: apps/web

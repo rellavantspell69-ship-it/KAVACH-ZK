@@ -1,0 +1,91 @@
+.sandbox{min-height:100svh;background:radial-gradient(ellipse 50% 31% at 85% 8%,#28361166,transparent),#060705;padding-bottom:9vh}
+.sandbox header{border-bottom:1px solid #ffffff1a}
+.sandbox section{padding:60px var(--g) 0;max-width:1610px;margin:auto}
+.sandbox h1,.sandbox h2{font-size:clamp(49px,5.25vw,94px);letter-spacing:-.065em}
+.sandbox h2{font-size:clamp(39px,4.35vw,80px);margin-bottom:40px}
+.sandbox .heading{margin-bottom:16px}
+.sandbox h1 em{display:inline}
+.sandbox .bankGrid{margin-top:28px}
+.sandbox .feedback:empty{min-height:0;padding:0}
+.sandbox .tag{font-size:11px;margin-bottom:14px}
+.sandbox p{font-size:14px;line-height:1.6;max-width:68ch;overflow-wrap:anywhere}
+.sandbox .btn{height:45px;font-size:13px;padding-inline:20px;gap:10px}
+.sandbox .btn svg{width:16px}
+.sandbox .row{gap:10px}
+.sandbox .panel{border-radius:16px;padding:clamp(19px,2.1vw,34px);min-width:0;background:linear-gradient(120deg,#151712e6,#0b0c0be6);box-shadow:inset 0 1px #fff1}
+.sandbox .panel.active{border-color:#a8da4a88;background:linear-gradient(120deg,#1f2813,#0e110b)}
+.sandbox .active svg,.sandbox .success,.sandbox .verified strong,.sandbox details a,.sandbox .verified a,.sandbox button[aria-pressed=true]{color:var(--lime)}
+.sandbox .warning{color:#ffb76e}
+.sandbox .feedback{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;min-height:50px;align-items:center}
+.sandbox .feedback a{text-decoration:underline}
+.sandbox .bankGrid,.sandbox .payGrid,.sandbox .exploreGrid,.sandbox .pair{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.sandbox .payGrid{margin:18px 0}
+.sandbox .payGrid form:last-child{grid-column:span 2}
+.sandbox .exploreGrid{grid-template-columns:1.2fr 1fr;gap:4vw;align-items:start}
+.sandbox .exploreGrid>div{min-width:0}
+.sandbox .pair{grid-template-columns:1fr auto 1fr;align-items:center}
+.sandbox .pair>svg{width:18px;color:#979a91;margin-top:22px}
+.sandbox .pair.bottom{align-items:end;margin:16px 0 8px}
+.sandbox .pair.bottom>div{width:18px}
+.sandbox h3{font-size:clamp(26px,2.45vw,52px);font-weight:480;letter-spacing:-.055em;margin:20px 0 0}
+.sandbox h4{font-size:23px;letter-spacing:-.045em;margin:0;font-weight:520}
+.sandbox form{display:grid;gap:12px;align-content:space-between}
+.sandbox small{font-size:10px;letter-spacing:.055em}
+.sandbox code{font-size:12px;text-transform:none;letter-spacing:0;overflow-wrap:anywhere;white-space:normal}
+.sandbox .accountList{margin-top:18px;max-height:132px;overflow:auto}
+.sandbox .accountList button{width:100%;border-top:1px solid #ffffff18;padding:10px 0;color:#b9bcb3}
+.sandbox label{display:grid;gap:8px;font-size:13px;color:#d8dbd1;min-width:0}
+.sandbox input,.sandbox select{border:1px solid #ffffff25;background:#090b08;border-radius:9px;width:100%;min-width:0;height:46px;padding:0 12px;color:#f5f6ee;font:13px var(--mono)}
+.sandbox .line{font:12px var(--mono);margin-top:24px}
+.sandbox .historyList{margin-top:22px;max-height:540px;overflow:auto}
+.sandbox .historyList button{display:grid;grid-template-columns:auto 1fr auto;gap:12px;width:100%;padding:20px 12px;align-items:center;border-top:1px solid #34372e;text-align:left;font-size:14px}
+.sandbox .historyList button[aria-pressed=true],.sandbox .historyList button:hover{background:#bcff3210}
+.sandbox .historyList button>span:last-child{text-align:right}
+.sandbox .historyList small{display:block;margin-top:6px}
+.sandbox .historyList svg{width:17px}
+.sandbox .receipt{scroll-margin:20px}
+.sandbox .receipt p{margin-top:8px;font-size:13px}
+.sandbox .posting{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;border-block:1px solid #ffffff21;margin:22px 0;padding:20px 0}
+.sandbox .journal{font-size:14px;padding:9px 0}
+.sandbox .receipt .btn{width:100%;margin-top:18px}
+.sandbox .verified{margin-top:18px}
+.sandbox .verified strong{display:flex;align-items:center;font-size:15px;gap:6px;letter-spacing:-.01em}
+.sandbox .verified a,.sandbox details,.sandbox [role=status]{font-size:14px}
+.sandbox details{margin:20px 0;padding:15px 0}
+.sandbox details p{margin-top:14px}
+.sandbox pre{max-height:320px;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:1050px){
+ .sandbox .local{display:none}
+ .sandbox .bankGrid,.sandbox .payGrid{gap:10px}
+ .sandbox .panel{padding:18px}
+ .sandbox .pair{gap:8px}
+}
+@media(max-width:900px){
+ .sandbox header{height:auto;display:grid;gap:15px;padding:20px 0}
+ .sandbox nav{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px}
+ .sandbox section{padding-top:35px}
+ .sandbox .bankGrid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+ .sandbox .payGrid,.sandbox .exploreGrid{grid-template-columns:1fr}
+ .sandbox .payGrid form:last-child{grid-column:auto}
+}
+@media(max-width:600px){
+ .sandbox .heading{align-items:start}
+ .sandbox .heading .btn{margin-top:4px;font-size:12px;padding:0 12px;height:36px}
+ .sandbox .pair{grid-template-columns:1fr;gap:14px}
+ .sandbox .pair>svg,.sandbox .pair.bottom>div{display:none}
+ .sandbox .bankGrid{grid-template-columns:1fr}
+ .sandbox h3{margin-top:6px}
+ .sandbox .accountList{margin-top:10px}
+ .sandbox .feedback{padding:12px 0}
+ .sandbox .historyList button{padding:12px 3px;font-size:12px;gap:6px}
+ .sandbox .historyList small{font-size:9px}
+ .sandbox .line{flex-wrap:wrap;gap:8px}
+ .sandbox .btn{white-space:normal}
+}
+.sandbox .journey{display:flex;position:static;flex-flow:row wrap;gap:8px 24px;margin-top:24px;font:12px var(--mono);color:#def7a3}
+.sandbox .journey a{display:inline-flex;align-items:center;min-height:44px}
+.sandbox .sessionNote{margin-top:10px;color:#bec3b9}
+.sandbox .sessionNote button{color:var(--lime);text-decoration:underline}
+.sandbox #send,.sandbox #receipt{scroll-margin-top:20px}
+.sandbox .accountList button{min-height:44px}
+.sandbox select:focus-visible,.sandbox summary:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
