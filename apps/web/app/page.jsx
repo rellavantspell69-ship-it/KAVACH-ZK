@@ -34,7 +34,7 @@ function Header(){
  const [open,set]=useState(false)
  return <header id="overview" onKeyDown={e=>{if(e.key==='Escape')set(false)}}>
   <a className="brand" href="#overview"><Logo id="origin"/>KAVACH-ZK</a>
-  <nav className={open?'show':''} onClick={()=>set(false)} aria-label="Main"><a href="#dashboard">Registry</a><a href="#architecture">Protocol</a><a href="#lab">Proof Lab</a><a href="#performance">Benchmarks</a></nav>
+  <nav className={open?'show':''} onClick={()=>set(false)} aria-label="Main"><a href="#dashboard">Registry</a><a href="#architecture">Protocol</a><a href="#lab">Proof Lab</a><a href="#performance">Benchmarks</a><a href="/sandbox/#advice">Intelligence Lab</a></nav>
   <div className="row navActions"><span className="local"><i/>{hosted?'Browser demo':'Local sandbox'}</span><Action href="/sandbox">Open Sandbox</Action></div><button className="menu" aria-label="Menu" aria-expanded={open} onClick={()=>set(!open)}>{open?<X/>:<Menu/>}</button>
  </header>
 }
@@ -49,8 +49,11 @@ function GlassWorkflowWindow({ledger}){
  useEffect(()=>{if(matchMedia("(prefers-reduced-motion: reduce)").matches)pause(true)},[])
  useEffect(()=>{
   if(paused||live)return
-  const timer=setInterval(()=>{if(!document.hidden)set(v=>(v+1)%6)},3100)
-  return ()=>clearInterval(timer)
+  let visible=false
+  const observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting})
+  observer.observe(ref.current)
+  const timer=setInterval(()=>{if(visible&&!document.hidden)set(v=>(v+1)%6)},3100)
+  return ()=>{observer.disconnect();clearInterval(timer)}
  },[paused,live])
  function choose(i){showSandbox(false);pause(true);set((i+6)%6)}
  return <div ref={ref} className="glass" id="glass"><div className="window">
@@ -72,7 +75,7 @@ function Hero({ledger}){
  return <section className="hero">
   <div className="intro"><div className="tag"><i/>Zero-knowledge protocol</div>
    <h1><span>Verify the </span><span>transaction. </span><em>Not the person.</em></h1>
-   <p>Zero-knowledge infrastructure for privacy-preserving financial fraud intelligence.</p>
+   <p>Prove a bank signed a payment without revealing your identity, account or amount. Try it with fictional transactions.</p>
    <div className="actions"><Action href="/sandbox">Open Sandbox</Action><Action alt href="#architecture" icon={ArrowDown}>Explore Architecture</Action></div>
   </div>
   <GlassWorkflowWindow ledger={ledger}/>
@@ -118,7 +121,7 @@ function ScrollFocusSection({id,anchor,tag,title,children}){
 }
 function ProtocolDashboard({records,ledger}){
  const latest=records.at(-1)
- return <ScrollFocusSection id="dashboard" anchor="dashAnchor" tag="02 / Protocol dashboard" title={<>Report <em>registry.</em></>}>
+ return <ScrollFocusSection id="dashboard" anchor="dashAnchor" tag="02 / Protocol dashboard" title={<>Report registry</>}>
   <Registry ledger={ledger}/><div className="panel dashboard"><div className="between row"><strong>Phase I demo runs</strong><span className="micro"><Activity size={16}/> Recorded · Local Anvil</span></div>
   <div className="stats">{[['Reports recorded',records.length],['Duplicates rejected',records.reduce((sum,r)=>sum+r.duplicates,0)],['Bank sessions',records.length],['Last verification',latest.verifyMs+' ms']].map(([name,v])=><div key={name}><small>{name}</small><b>{v}</b></div>)}</div>
   <div className="tableWrap" tabIndex={0} role="region" aria-label="Recorded synthetic transactions"><table><thead><tr>{['Session','Transaction hash','Bank activity','Proof','Registry review','Verify time'].map(s=><th key={s}>{s}</th>)}</tr></thead>
@@ -131,7 +134,7 @@ function PrivacyComparison({sample,ledger}){
  if(payment)sample=payment
  const names=payment?['Nullifier','Recipient','Binding','Issuer root','Context']:['Nullifier','Binding','Issuer X','Issuer Y','Subject','Context']
  const [pos,set]=useState(47)
- return <ScrollFocusSection id="privacy" anchor="privacyAnchor" tag="03 / Disclosure" title={<>What stays <em>private?</em></>}>
+ return <ScrollFocusSection id="privacy" anchor="privacyAnchor" tag="03 / Disclosure" title={<>What stays private?</>}>
  <div className="comparison panel" style={{'--pos':pos+'%'}}>
   <div className="between"><strong>Traditional disclosure</strong><strong><em>Zero-knowledge proof</em></strong></div>
   <div className="compareGrid">
@@ -153,7 +156,7 @@ function ProofLaboratory({records,run,busy,status,error,ledger}){
  ['Verification',hosted?'SnarkJS verifies the Groth16 proof in this tab. No on-chain submission occurs.':'SnarkJS and the generated Solidity verifier check the proof. The contract requires the configured issuer root and relay context.','5 public signals'],
  ['Nullifier',hosted?'One report per payment in this session. Resetting the tab clears its history.':'The registry consumes one tag per bank and transaction, across relayer sessions.',hosted?'Session registry':'Persistent local registry']]:labStages
  const [name,text,out]=steps[index]
- return <ScrollFocusSection id="lab" anchor="labAnchor" tag="04 / Interactive laboratory" title={<>Generate a <em>proof.</em></>}>
+ return <ScrollFocusSection id="lab" anchor="labAnchor" tag="04 / Interactive laboratory" title={<>Prove a payment</>}>
   <PaymentLab ledger={ledger} disabled={busy}/><div className="lab split"><div className="choices">{steps.map(([s],i)=><button key={s} aria-pressed={i===index} onClick={()=>set(i)}><small>{pad(i+1)}</small>{s}{i===3&&steps===labStages&&<small>Concept</small>}<ArrowRight size={16}/></button>)}</div>
   <div className="panel labArt"><Diagram index={index}/><div><small>{out}</small><h3>{name}</h3><p>{text}</p></div></div></div>
   {hosted?<div className="run row"><Action href="/sandbox">Open Sandbox</Action><p>Phase I samples are recorded examples. Generate a fresh Phase II proof with a synthetic payment.</p></div>:<div className="run row"><button className="btn" disabled={busy||ledger.busy} onClick={run}><ScanLine size={18}/>{busy?'Running demo…':'Run Phase I demo'}</button><p role="status" className={error?'error':''}>{error||status||'Independent example using a fresh credential and temporary registry.'}</p></div>}
@@ -166,7 +169,7 @@ function PerformanceMeter({records,sandbox}){
  const metrics=[['proveMs','Proof generation','ms'],['verifyMs','Verification','ms'],['gas','Report gas','gas'],['bytes','Proof JSON','B']].filter(([key])=>data.every(r=>Number.isFinite(r[key])))
  const peak=Object.fromEntries(metrics.map(([key])=>[key,records.reduce((n,r)=>Math.max(n,r[key]||0),1)]))
  const mean=key=>+(data.reduce((s,r)=>s+r[key],0)/n).toFixed(2)
- return <ScrollFocusSection id="performance" anchor="meterAnchor" tag="05 / Measured performance" title={<>Protocol <em>benchmarks.</em></>}>
+ return <ScrollFocusSection id="performance" anchor="meterAnchor" tag="05 / Measured performance" title={<>Verification performance</>}>
  <div className="meter panel"><div className="between"><strong>{sandbox?"Sandbox":"Phase I demo"} · Latest {n} of {records.length} samples</strong><small>{n} synthetic transaction{n>1?'s':''}</small></div>
  <div className="ruler"><input type="range" min={1} max={records.length} value={n} aria-label="Benchmark sample size" onChange={e=>set(+e.target.value)}/></div>
  <div className="stats">{metrics.map(([key,label,unit])=><div key={key}><small>{label}</small><b>{mean(key)} <small>{unit}</small></b><div className="chart">{data.map(r=><i key={r.tx} title={r[key]+' '+unit} style={{height:r[key]/peak[key]*100+'%'}}/>)}</div></div>)}</div>
@@ -176,7 +179,7 @@ function PerformanceMeter({records,sandbox}){
 function FinalProtocolSeal(){
  const dialog=useRef()
  return <footer><div id="seal"><Logo/><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" stroke="currentColor" strokeWidth="1" fill="none" pathLength="100" strokeDasharray="100"/></svg></div>
- <h2>Trust the proof.<br/><em>Protect the person.</em></h2>
+ <h2>Proof of payment.<br/><em>Identity withheld.</em></h2>
  <div className="actions"><Action href="/sandbox">Open Sandbox</Action><Action href="#lab" alt icon={ScanLine}>Generate a Proof</Action></div>
  <div className="links row"><a href={sourceURL()} target="_blank" rel="noreferrer">Read the Protocol ↗</a><button onClick={()=>dialog.current.showModal()}>Explore the Source Code ↗</button></div>
  <dialog ref={dialog}><div className="between"><strong>Protocol source</strong><button aria-label="Close" onClick={()=>dialog.current.close()}><X/></button></div>{['circuits/payment.circom','contracts/src/PaymentRegistry.sol','packages/sandbox/relay.ts','circuits/transaction.circom','circuits/lib/credential.circom','packages/sdk/index.ts','contracts/src/Reports.sol','scripts/demo.ts','tests/report.test.ts'].map(file=><a className="row" target="_blank" rel="noreferrer" href={sourceURL(file)} key={file}><Code2 size={17}/>{file}</a>)}</dialog></footer>

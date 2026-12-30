@@ -16,7 +16,7 @@ const short=id=>id.slice(6,9)+' · '+id.slice(-6).toUpperCase()
 import {hosted,sandbox as api,sourceURL,resetSession} from '../runtime'
 function Nav(){
  return <header><a className="brand" href="/"><Logo/>KAVACH-ZK</a>
- <nav aria-label="Sandbox sections"><a href="#payments">Payment Sandbox</a><a href="#explorer">Transaction Explorer</a><a href="#advice">Scam check</a><a href="/#lab">ZK Lab</a><a href={sourceURL()} target="_blank" rel="noreferrer">Documentation</a></nav>
+ <nav aria-label="Sandbox sections"><a href="#payments">Payment Sandbox</a><a href="#explorer">Transaction Explorer</a><a href="#advice">Intelligence Lab</a><a href="/#lab">ZK Lab</a><a href={sourceURL()} target="_blank" rel="noreferrer">Documentation</a></nav>
  <span className="local"><i/>Synthetic only</span></header>
 }
 function Receipt({payment:p,entries,credential,selected,busy,send}){
@@ -121,7 +121,7 @@ export default function Sandbox(){
    {hosted&&<p className="sessionNote">This tab holds your synthetic ledger. It expires after 30 minutes of inactivity. <button onClick={()=>{if(confirm('Clear this tab’s fictional accounts and reports?'))resetSession()}}>Reset session</button></p>}
    {!state&&<div role="status" className="feedback warning">{error||'Loading local accounts…'}</div>}
    {state&&<>
-    <nav className="journey" aria-label="Payment workflow"><a href="#send">01 · Send funds</a><a href="#explorer">02 · Inspect receipt</a><a href="/#lab">03 · Prove payment ↗</a></nav>
+    <nav className="journey" aria-label="Payment workflow"><a href="#send">01 · Send funds</a><a href="#explorer">02 · Inspect receipt</a><a href="/#lab">03 · Prove payment ↗</a><a href="#advice">Inspect a message ↓</a></nav>
     <div className="bankGrid">{Object.entries(state.banks).map(([id,name])=>{
      const list=accounts.filter(a=>a.bank===id)
      return <article className={'panel '+(source?.bank===id?'active':'')} key={id}>
@@ -165,8 +165,8 @@ export default function Sandbox(){
    <Receipt payment={payment} entries={state.entries.filter(e=>e.payment===payment?.id)} credential={credential?.transaction===payment?.id?credential:null} selected={state.selected===payment?.id} busy={busy} send={send}/>
    </div>
    <div role="status" className={error?'warning':'success'}>{busy?'Processing local request…':error||message}</div>
-   <details><summary>Research modules and availability</summary><p><a href="#advice">Scam check</a> reviews fictional messages. <a href="/#lab">ZK Laboratory ↗</a> proves your selected transfer. <a href="/#dashboard">Report registry ↗</a> tracks submissions. <a href="/#performance">Research Benchmarks ↗</a> displays sandbox measurements once available.</p>
-    <p>Planned · Security Laboratory, Fraud Intelligence, Transaction Graph, Private Registry, Bank Network and Sharding Simulator.</p></details>
+   <details><summary>Research modules and availability</summary><p><a href="#advice">Intelligence Lab</a> reviews fictional messages. <a href="/#lab">ZK Laboratory ↗</a> proves your selected transfer. <a href="/#dashboard">Report registry ↗</a> tracks submissions. <a href="/#performance">Research Benchmarks ↗</a> displays sandbox measurements once available.</p>
+    <p>Planned · Security Laboratory, Transaction Graph, Private Registry, Bank Network and Sharding Simulator.</p></details>
   </section>}
   <Analyzer/>
  </main>

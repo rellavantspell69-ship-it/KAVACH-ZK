@@ -17,3 +17,11 @@ The script checks the weight hash, runs CPU inference in bfloat16, and optimizes
 Compare base and adapter correct counts, missed requests and false alarms in metrics.json. Treat the results as a smoke test. Expand with independently reviewed multilingual examples and a fresh blind test before considering integration. Never replace deterministic safeguards based on these results.
 
 The [saved adapter](adapter/) requires the pinned base model. In the [held-out results](adapter/metrics.json), correct classifications rose from 8/16 to 14/16. The adapter missed a refund request and flagged advice to check the official app.
+
+## Intelligence Lab evaluation
+
+Run `node research/benchmark.mjs` from the repository root. It trains a separate word and bigram logistic classifier and writes synthetic JSONL, weights and metrics to `build/classifier`. The 5,000 training rows use 50 base messages. The 1,000 evaluation rows use 20 separate base messages. Prefix and suffix variations test formatting sensitivity. They do not constitute 1,000 independent scenarios.
+
+With the Studio Python environment and pinned checkpoint above, run `python research/check_adapter.py` after the benchmark. It evaluates the existing Qwen adapter on the 20 unmodified messages without network calls. The adapter missed four of ten risky requests and flagged one of ten benign examples. Results and inference times are in `build/classifier/qwen.json`.
+
+The browser rules flagged 250 of 500 risky variants and 50 of 500 benign variants. The word classifier flagged 405 risky and 115 benign variants. Neither experimental classifier meets the release thresholds. Neither changes the checker’s verdict. Use a fresh, independently labeled dataset before making accuracy claims. Critical gaps include indirect requests, multilingual wording and contextual negation.
